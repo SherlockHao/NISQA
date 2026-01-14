@@ -1,0 +1,4 @@
+filename,mos_pred,model
+batch_output_2.wav,4.773014545440674,NISQAv2_mos_only
+emb_yiya.wav,4.213792324066162,NISQAv2_mos_only
+out_yiya_en.wav,4.060445785522461,NISQAv2_mos_only
